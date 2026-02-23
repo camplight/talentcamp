@@ -1,6 +1,6 @@
-# Camplight Talent — Landing Page
+# TalentCamp — Landing Page
 
-Landing page for the Camplight Talent Service Line sub-brand. A single-page marketing site targeting CTOs, VPs of Engineering, and HR leaders at scale-ups and enterprises in the EU/Israel market.
+Landing page for TalentCamp by Camplight. A single-page marketing site targeting CTOs, VPs of Engineering, and HR leaders at scale-ups and enterprises in the EU/Israel market.
 
 ## Stack
 
@@ -28,13 +28,15 @@ Sections render in this order inside `src/App.jsx`:
 
 | Component | Section ID | Purpose |
 |---|---|---|
-| `Navbar` | — | Fixed pill nav, morphs on scroll via GSAP |
+| `Navbar` | — | Fixed pill nav, morphs on scroll via GSAP. Links: Why Us, Vetting, Pricing, Community |
 | `Hero` | — | Full-viewport hero, staggered GSAP fade-up, Unsplash bg |
 | `Features` | `#features` | 3 value-prop cards with looping React animations |
 | `Philosophy` | `#philosophy` | Large serif statement, parallax bg, ScrollTrigger |
+| `BentoGrid` | `#support` | 5-card bento: 15k+ network stat, Employer of Record, Streamlined Payroll & Compliance, Software/Hardware on Demand, Dedicated Partner Success |
 | `Protocol` | `#protocol` | Pinned scroll — 3 stacking cards for the vetting steps |
 | `Economics` | `#economics` | Pricing tiers: Direct Hire (9%), B2B Augmentation (flat), Direct Hire+Guarantee (20%) |
-| `Footer` | — | Brand, nav links, status indicator |
+| `Community` | `#community` | 3 community partner cards: BDA, Techlight, Patio — trust-first talent network |
+| `Footer` | — | Brand, single row of nav links (mirrors navbar), status indicator |
 
 ## Design System (Tailwind tokens)
 
@@ -67,15 +69,24 @@ Three animated value-prop cards. All animations are pure React `useState` + `set
 ### Protocol.jsx
 GSAP pinned scroll section. 3 cards stack on top of each other as the user scrolls. Each card has an ambient SVG animation (rotating geometry, scanning laser, EKG pulse).
 
+### BentoGrid.jsx
+5-card bento grid. GSAP stagger fade-up on scroll. Cards: 15k+ network stat (with avatar cluster), Employer of Record (contract card graphic), Streamlined Payroll & Compliance (purple gradient, floating number chips), Software/Hardware & Office on Demand (SVG devices mockup), Dedicated Partner Success (full-width, network SVG graphic).
+
+### Protocol.jsx
+GSAP pinned scroll section. 3 cards stack on top of each other as the user scrolls. Each card has an ambient SVG animation (rotating geometry, scanning laser, EKG pulse).
+
 ### Economics.jsx
 Static pricing cards. Middle card (B2B Augmentation) is highlighted. No animations.
 
+### Community.jsx
+3 partner community cards. GSAP stagger fade-up on scroll. Each card shows a logo image + description. Partners: Bulgarian Digital Alliance, Techlight, Patio. Logo assets in `src/assets/images/`.
+
 ## Context Documents
 
-Business strategy and copy source material live one level up:
+Business strategy and copy source material:
 ```
-../talent-service-line-presentation.md     — slide deck export, community/model overview
-../Talent_service_line V2 Full Internal Version.md  — full internal brief, ICP, pricing philosophy, guarantees
+business-context-docs/talent-service-line-presentation.md          — slide deck export, community/model overview
+business-context-docs/Talent_service_line V2 Full Internal Version.md  — full internal brief, ICP, pricing philosophy, guarantees
 ```
 
 Read these before writing any copy or restructuring sections.

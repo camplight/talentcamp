@@ -35,9 +35,10 @@ export default function Navbar() {
     }, []);
 
     const navLinks = [
-        { name: 'Platform', href: '#features' },
-        { name: 'Philosophy', href: '#philosophy' },
-        { name: 'Vetting', href: '#protocol' }
+        { name: 'Why Us', href: '#features' },
+        { name: 'Vetting', href: '#protocol' },
+        { name: 'Pricing', href: '#economics' },
+        { name: 'Community', href: '#community' },
     ];
 
     return (
@@ -47,7 +48,7 @@ export default function Navbar() {
                 className="pointer-events-auto relative flex items-center justify-between gap-6 md:gap-12 rounded-[5rem] border border-white/5 bg-white/[0.02] backdrop-blur-md px-10 py-4 text-white transition-all duration-500 w-auto max-w-[98vw] shadow-2xl"
             >
                 <div className="font-sans font-bold tracking-tight text-xl z-50 flex-shrink-0">
-                    Camplight <span className="text-accent underline decoration-accent/30 decoration-2 underline-offset-4">Talent</span>
+                    Talent<span className="text-accent underline decoration-accent/30 decoration-2 underline-offset-4">Camp</span>
                 </div>
 
                 {/* Desktop Menu */}
@@ -62,9 +63,9 @@ export default function Navbar() {
                 </ul>
 
                 <div className="flex items-center gap-4 z-50">
-                    <button className="hidden sm:block magnetic-btn rounded-full bg-accent px-6 py-2.5 font-sans font-semibold text-[13px] text-white shadow-lg shadow-accent/20 hover:shadow-accent/40 transition-all duration-500 hover:scale-105 active:scale-95">
+                    <a href="mailto:team@camplight.net?subject=Expanding%20Our%20Engineering%20Team" className="hidden sm:block magnetic-btn rounded-full bg-accent px-6 py-2.5 font-sans font-semibold text-[13px] text-white shadow-lg shadow-accent/20 hover:shadow-accent/40 transition-all duration-500 hover:scale-105 active:scale-95">
                         Expand Your Team
-                    </button>
+                    </a>
 
                     {/* Mobile Toggle */}
                     <button
@@ -98,9 +99,9 @@ export default function Navbar() {
                             </li>
                         ))}
                         <li className="w-full pt-4 border-t border-white/10">
-                            <button className="w-full rounded-full bg-accent py-4 font-sans font-semibold text-white">
+                            <a href="mailto:team@camplight.net?subject=Expanding%20Our%20Engineering%20Team" className="w-full rounded-full bg-accent py-4 font-sans font-semibold text-white block text-center">
                                 Expand Your Team
-                            </button>
+                            </a>
                         </li>
                     </ul>
                 </div>

@@ -70,10 +70,10 @@ export default function Hero() {
                     </p>
 
                     <div ref={ctaRef} className="mt-12 flex items-center gap-6">
-                        <button className="magnetic-btn rounded-[2rem] bg-white px-8 py-4 font-sans text-lg font-bold text-background shadow-xl hover:shadow-white/20">
+                        <a href="mailto:team@camplight.net?subject=Expanding%20Our%20Engineering%20Team" className="magnetic-btn rounded-[2rem] bg-white px-8 py-4 font-sans text-lg font-bold text-background shadow-xl hover:shadow-white/20">
                             <span className="relative z-10">Expand Your Team</span>
                             <span className="hover-bg bg-accent/10"></span>
-                        </button>
+                        </a>
                         <a href="#philosophy" className="hover-lift font-mono text-sm tracking-widest uppercase opacity-70 hover:opacity-100 transition-opacity flex items-center gap-2">
                             Discover How <span className="text-xl">↓</span>
                         </a>

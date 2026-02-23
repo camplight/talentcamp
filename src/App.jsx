@@ -6,8 +6,10 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Features from './components/Features';
 import Philosophy from './components/Philosophy';
+import BentoGrid from './components/BentoGrid';
 import Protocol from './components/Protocol';
 import Economics from './components/Economics';
+import Community from './components/Community';
 import Footer from './components/Footer';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -26,8 +28,10 @@ export default function App() {
                 <Hero />
                 <Features />
                 <Philosophy />
+                <BentoGrid />
                 <Protocol />
                 <Economics />
+                <Community />
             </main>
 
             <Footer />
