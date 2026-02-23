@@ -69,7 +69,7 @@ export default function Hero() {
                         Extend your engineering team with high-quality technical talent. Transparent economics, rigorous vetting, and seamless integration.
                     </p>
 
-                    <div ref={ctaRef} className="mt-12 flex items-center gap-6">
+                    <div ref={ctaRef} className="mt-12 flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6">
                         <a href="mailto:team@camplight.net?subject=Expanding%20Our%20Engineering%20Team" className="magnetic-btn rounded-[2rem] bg-white px-8 py-4 font-sans text-lg font-bold text-background shadow-xl hover:shadow-white/20">
                             <span className="relative z-10">Expand Your Team</span>
                             <span className="hover-bg bg-accent/10"></span>

@@ -154,10 +154,10 @@ export default function Protocol() {
     }, []);
 
     return (
-        <section ref={containerRef} id="protocol" className="relative h-screen w-full bg-background overflow-hidden flex items-center justify-center">
+        <section ref={containerRef} id="protocol" className="relative h-screen w-full bg-background overflow-hidden flex items-start justify-center pt-[220px] pb-10 md:pt-0 md:pb-0 md:items-center">
 
             {/* Section header */}
-            <div className="absolute top-8 left-0 right-0 text-center z-20 px-6 pointer-events-none">
+            <div className="absolute top-20 md:top-16 left-0 right-0 text-center z-20 px-6 pointer-events-none">
                 <p className="font-mono text-xs uppercase tracking-widest text-accent mb-3">The Camplight Standard</p>
                 <h2 className="font-sans text-4xl md:text-5xl font-bold tracking-tight text-white">Vetting Protocol</h2>
                 <p className="font-body text-sm text-white/55 mt-3 max-w-md mx-auto leading-relaxed">
@@ -166,16 +166,16 @@ export default function Protocol() {
             </div>
 
             {/* Cards container */}
-            <div className="relative w-full max-w-4xl h-[58vh] mx-auto px-6">
+            <div className="relative w-full max-w-4xl h-[calc(100vh-260px)] md:h-[58vh] mx-auto px-6">
                 {steps.map((step, index) => (
                     <div
                         key={index}
-                        className={`protocol-card absolute inset-0 flex flex-col md:flex-row items-center gap-10 md:gap-12 backdrop-blur-3xl border border-white/10 rounded-[3rem] p-10 md:p-12 shadow-2xl origin-top overflow-hidden
+                        className={`protocol-card absolute inset-0 flex flex-col md:flex-row items-center gap-5 md:gap-12 backdrop-blur-3xl border border-white/10 rounded-[3rem] p-6 md:p-12 shadow-2xl origin-top overflow-hidden
                             ${index > 0 ? 'translate-y-[100vh]' : ''}`}
                         style={{ zIndex: index + 1 }}
                     >
                         {/* SVG Visual */}
-                        <div className="relative w-full md:w-1/2 aspect-square max-w-[260px] flex items-center justify-center z-10">
+                        <div className="flex relative w-full md:w-1/2 aspect-square max-w-[96px] md:max-w-[260px] items-center justify-center z-10 mx-auto md:mx-0 flex-shrink-0">
                             <div className="absolute inset-0 bg-primary/10 rounded-full blur-3xl opacity-50" />
                             {step.svg}
                         </div>
@@ -184,7 +184,7 @@ export default function Protocol() {
                         <div className="relative w-full md:w-1/2 flex flex-col z-10">
                             <span className="font-mono text-xs uppercase tracking-widest text-accent mb-4">Step 0{index + 1}</span>
                             <h3 className="font-sans text-3xl md:text-4xl font-bold mb-5 text-white leading-tight">{step.title}</h3>
-                            <p className="font-body text-base md:text-lg text-white/70 leading-relaxed">{step.desc}</p>
+                            <p className="font-body text-sm md:text-lg text-white/70 leading-relaxed">{step.desc}</p>
                             {step.guarantee && (
                                 <div className="mt-6 flex items-center gap-4 bg-accent/10 border border-accent/30 rounded-2xl px-5 py-4">
                                     <span className="font-mono text-accent text-3xl font-bold leading-none">90</span>

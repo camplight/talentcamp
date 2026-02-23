@@ -35,7 +35,7 @@ function AvatarCluster() {
 function ContractCard() {
     const items = ['Employment contracts', 'Tax & legal compliance', 'Benefits & contributions', 'HR administration'];
     return (
-        <div className="absolute top-5 right-5 w-48 bg-background/70 backdrop-blur-sm border border-white/10 rounded-xl p-3 pointer-events-none">
+        <div className="relative self-end mt-4 md:absolute md:top-5 md:right-5 md:mt-0 w-48 bg-background/70 backdrop-blur-sm border border-white/10 rounded-xl p-3 pointer-events-none">
             <div className="flex items-center gap-2 mb-2.5 pb-2 border-b border-white/10">
                 <div className="w-5 h-5 rounded-full bg-accent/20 flex items-center justify-center flex-shrink-0">
                     <svg viewBox="0 0 10 10" className="w-3 h-3" fill="none">
@@ -68,7 +68,7 @@ function PayrollFloats() {
         { amount: '€ 1,500', label: 'Benefits', style: { top: '96px', right: '110px' } },
     ];
     return (
-        <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <div className="relative mt-4 min-h-[120px] md:absolute md:inset-0 md:mt-0 md:min-h-0 pointer-events-none overflow-hidden">
             {chips.map(({ amount, label, style }, i) => (
                 <div
                     key={i}
@@ -216,22 +216,21 @@ export default function BentoGrid() {
                     </div>
 
                     {/* Card 2 — Employer of Record (large, 2 col) */}
-                    <div className="bento-card relative md:col-span-2 rounded-2xl border border-white/10 bg-[#241540] p-6 overflow-hidden min-h-[200px]">
-                        <ContractCard />
+                    <div className="bento-card relative md:col-span-2 rounded-2xl border border-white/10 bg-[#241540] p-6 overflow-hidden min-h-[200px] flex flex-col md:block">
                         <div className="max-w-xs relative z-10">
                             <p className="font-sans font-bold text-xl text-white">Employer of Record</p>
                             <p className="font-body text-white/50 text-sm mt-2 leading-relaxed">
                                 We take on full employer responsibilities — contracts, compliance, and benefits — so you stay lean and legally protected.
                             </p>
                         </div>
+                        <ContractCard />
                     </div>
 
                     {/* Card 3 — Streamlined Payroll (accent, 2 col) */}
                     <div
-                        className="bento-card relative md:col-span-2 rounded-2xl overflow-hidden min-h-[240px] p-6"
+                        className="bento-card relative md:col-span-2 rounded-2xl overflow-hidden min-h-[240px] p-6 flex flex-col md:block"
                         style={{ background: 'linear-gradient(135deg, #4B1D8F 0%, #6A2DBE 55%, #7B35C8 100%)' }}
                     >
-                        <PayrollFloats />
                         <div className="relative z-10 max-w-[260px]">
                             <p className="font-sans font-bold text-3xl md:text-4xl text-white leading-tight">
                                 Streamlined<br />Payroll &<br />Compliance
@@ -240,6 +239,7 @@ export default function BentoGrid() {
                                 Multi-country payroll and local tax compliance, handled with no friction.
                             </p>
                         </div>
+                        <PayrollFloats />
                     </div>
 
                     {/* Card 4 — Software, Hardware & Office (1 col) */}
