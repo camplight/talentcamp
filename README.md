@@ -80,13 +80,3 @@ Static pricing cards. Middle card (B2B Augmentation) is highlighted. No animatio
 
 ### Community.jsx
 3 partner community cards. GSAP stagger fade-up on scroll. Each card shows a logo image + description. Partners: Bulgarian Digital Alliance, Techlight, Patio. Logo assets in `src/assets/images/`.
-
-## Context Documents
-
-Business strategy and copy source material:
-```
-business-context-docs/talent-service-line-presentation.md          — slide deck export, community/model overview
-business-context-docs/Talent_service_line V2 Full Internal Version.md  — full internal brief, ICP, pricing philosophy, guarantees
-```
-
-Read these before writing any copy or restructuring sections.
